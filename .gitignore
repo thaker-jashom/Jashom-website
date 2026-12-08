@@ -73,3 +73,7 @@ out
 # Storybook build outputs
 storybook-static
 
+# Local secrets: never commit (restored after malware removed these lines)
+.env
+**/.env
+.env.local
